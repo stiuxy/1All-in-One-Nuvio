@@ -17,6 +17,20 @@
       "contentLanguage": ["en", "ja"]
     },
     {
+      "id": "hackstore2",
+      "name": "Hackstore2",
+      "description": "Hackstore2 — latino/castellano vía vimeos.net (HLS)",
+      "version": "1.0.0",
+      "author": "Josep-o",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/hackstore2.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": ["m3u8", "mp4"],
+      "logo": "https://raw.githubusercontent.com/HnDK0/external-sources/refs/heads/v2/icons/hackstore2.png",
+      "contentLanguage": ["es", "en"]
+    },
+    {
       "id": "4khdhub",
       "name": "4KHDHub",
       "description": "4KHDHub direct links",
